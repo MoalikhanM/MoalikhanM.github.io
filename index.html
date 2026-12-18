@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alikhan Oral</title>
+<meta name="claude:search" content="Personal portfolio website of a Data Scientist and AI Engineer, in English and Russian with a language switch. A dark navy one-page site with a hero illustration of connected AI specialisations, key figures, project cards linking to GitHub showcase repositories, an experience timeline, skills, education and contact links. Similar to a developer portfolio or online resume.">
+<meta name="description" content="Alikhan Oral — Data Scientist / AI Engineer. Production ML and LLM systems for national-scale government services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1424;--bg2:#121c33;--card:#17223b;--line:#26324d;--ink:#eef3fb;--mute:#9fb0c7;--acc:#5aa9ff;--acc2:#8fd0ff;--good:#6fe0a3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip}
+a{color:var(--acc2);text-decoration:none}a:hover{text-decoration:underline}
+img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.5px;margin-bottom:12px}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);font-size:17px;max-width:68ch;margin:0 0 32px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(13,20,36,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-size:17px;margin-right:auto}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .links a{color:var(--mute);font-size:15px}
+nav .links a:hover{color:var(--ink);text-decoration:none}
+.lang{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.lang button{font:600 14px Inter,system-ui,sans-serif;min-width:48px;min-height:40px;padding:0 12px;border:0;background:transparent;color:var(--mute);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--acc);color:#081022}
+.lang button:focus-visible{outline:2px solid var(--acc2);outline-offset:-2px}
+@media(max-width:600px){nav{position:static}nav .wrap{gap:10px 16px}nav .links{order:3;width:100%;gap:14px}}
+</style>
+<nav><div class="wrap">
+  <b data-t="name">Alikhan Oral</b>
+  <div class="links"><a href="#about" data-t="nav_about">About</a><a href="#projects" data-t="nav_projects">Projects</a><a href="#experience" data-t="nav_exp">Experience</a><a href="#skills" data-t="nav_skills">Skills</a><a href="#contact" data-t="nav_contact">Contact</a></div>
+  <div class="lang" role="group" aria-label="Language"><button id="l-en" type="button" aria-pressed="true">EN</button><button id="l-ru" type="button" aria-pressed="false">RU</button></div>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 85% 0%,#1f3358 0%,transparent 60%),var(--bg)}
+.hero svg.net{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .role{color:var(--acc2);font-weight:600;font-size:18px;margin-bottom:14px}
+.hero h1{font-size:clamp(36px,5vw,56px);font-weight:800;letter-spacing:-1px;margin-bottom:18px}
+.hero p{color:#c9d4e3;font-size:17px;max-width:52ch;margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#081022}
+.btn:hover{text-decoration:none;filter:brightness(1.1)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+.illu{position:relative;user-select:none;-webkit-user-select:none}
+.illu svg{width:100%;height:auto;display:block;overflow:visible}
+.illu text{font-family:Inter,system-ui,sans-serif}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.illu{max-width:520px;margin:0 auto}}
+</style>
+<header class="hero band" id="top">
+<svg class="net" id="net" aria-hidden="true"></svg>
+<div class="wrap">
+  <div>
+    <div class="role">Data Scientist / AI Engineer</div>
+    <h1 data-t="name">Alikhan Oral</h1>
+    <p data-t="hero_p">I build machine learning and LLM systems that run in production — scoring, forecasting, NLP and AI agents for national-scale government services in Kazakhstan.</p>
+    <div class="btns">
+      <a class="btn pri" href="#projects" data-t="btn_projects">See projects</a>
+      <a class="btn" href="https://www.linkedin.com/in/alikhan-oral-5923481b9/">LinkedIn</a>
+      <a class="btn" href="https://github.com/MoalikhanM">GitHub</a>
+      <a class="btn" id="cv" href="Alikhan_Oral_CV.pdf" hidden data-t="btn_cv">Download CV</a>
+    </div>
+  </div>
+  <div class="illu" aria-hidden="true">
+    <svg viewBox="0 0 560 470">
+      <defs>
+        <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5aa9ff" stop-opacity=".55"/><stop offset="1" stop-color="#5aa9ff" stop-opacity="0"/></radialGradient>
+        <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fd0ff"/><stop offset="1" stop-color="#2f6fd6"/></linearGradient>
+        <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a47"/><stop offset="1" stop-color="#141d33"/></linearGradient>
+      </defs>
+      <circle cx="280" cy="235" r="210" fill="url(#glow)"/>
+      <circle cx="280" cy="235" r="165" fill="none" stroke="#5aa9ff" stroke-opacity=".18" stroke-dasharray="3 7"/>
+      <circle cx="280" cy="235" r="110" fill="none" stroke="#5aa9ff" stroke-opacity=".12"/>
+      <g id="links" stroke="#5aa9ff" stroke-opacity=".45" stroke-width="1.5"></g>
+      <circle cx="280" cy="235" r="62" fill="url(#core)"/>
+      <circle cx="280" cy="235" r="62" fill="none" stroke="#cfe8ff" stroke-opacity=".6" stroke-width="2"/>
+      <text x="280" y="229" text-anchor="middle" fill="#081022" font-size="22" font-weight="800">AI</text>
+      <text id="core2" x="280" y="253" text-anchor="middle" fill="#081022" font-size="13" font-weight="600">in production</text>
+      <g id="chips"></g>
+    </svg>
+  </div>
+</div>
+</header>
+
+<style>
+.stats{background:var(--bg2);border-block:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stat b{display:block;font-size:clamp(30px,3.6vw,44px);font-weight:800;color:var(--acc2);line-height:1.1}
+.stat span{color:var(--mute);font-size:15px}
+@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats band" style="padding-block:clamp(28px,4vw,48px)"><div class="wrap" id="stats"></div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.about p{color:#c9d4e3;margin:0 0 16px;max-width:68ch}
+.facts{align-self:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts div:last-child{border:0}
+.facts span{color:var(--mute);flex:none}
+.facts b{text-align:right;font-weight:600}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about band" id="about"><div class="wrap">
+  <div>
+    <h2 data-t="about_h">About me</h2>
+    <p data-t="about_1">I'm a Data Scientist and AI Engineer who takes models from the first prototype to systems people use every day. For almost three years at E-Finance Center, the state IT integrator of Kazakhstan, I built AI solutions for the Ministry of Finance, the State Revenue Committee, the Ministry of National Economy and the Ministry of Industry and Construction.</p>
+    <p data-t="about_2">My work covers the full cycle: collecting and integrating data, training scoring, forecasting and NLP models, building LLM agents, serving models on GPU clusters, and integrating them into existing platforms. I also present results and model logic to senior decision-makers, including ministers and members of Parliament.</p>
+    <p data-t="about_3">Before that, I worked on computer vision — real-time object detection and medical image classification — during my studies in South Korea and an internship in Astana.</p>
+  </div>
+  <div class="facts" id="facts"></div>
+</div></section>
+
+<style>
+.projects{background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card .img{aspect-ratio:16/9;overflow:hidden;background:#0b1120;border-bottom:1px solid var(--line)}
+.card .img img{width:100%;height:100%;object-fit:cover;object-position:top}
+.card .body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{font-size:22px;font-weight:700}
+.card p{margin:0;color:#c9d4e3;font-size:15.5px}
+.card .res{color:var(--good);font-weight:600;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:#0f1830;border:1px solid var(--line);color:var(--mute)}
+.card a.more{font-weight:600;font-size:15px}
+.other{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mini{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:rgba(23,34,59,.5)}
+.mini h4{margin:0 0 6px;font-size:16px}
+.mini p{margin:0;color:var(--mute);font-size:14.5px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.other{grid-template-columns:1fr}}
+</style>
+<section class="projects band" id="projects"><div class="wrap">
+  <h2 data-t="proj_h">Selected projects</h2>
+  <p class="lead" data-t="proj_lead">Government projects, so the source code is private. Each GitHub repository shows the problem, the solution, the results and screenshots.</p>
+  <div class="grid" id="cards"></div>
+  <div class="other" id="other"></div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:18px}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.job .when{color:var(--mute);font-size:15px}
+.job .when b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+.job h3{font-size:20px;margin-bottom:4px}
+.job .org{color:var(--acc2);font-weight:600;margin-bottom:10px}
+.job ul{margin:0;padding-left:18px;color:#c9d4e3}
+.job li{margin-bottom:6px}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:8px}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <h2 data-t="exp_h">Experience</h2>
+  <p class="lead" data-t="exp_lead">From computer vision research to production AI for national-scale systems.</p>
+  <div class="tl" id="jobs"></div>
+</div></section>
+
+<style>
+.skills{background:var(--bg2)}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sk div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.sk h3{font-size:17px;margin-bottom:10px;color:var(--acc2)}
+.sk p{margin:0;color:#c9d4e3;font-size:15px}
+@media(max-width:900px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="skills band" id="skills"><div class="wrap">
+  <h2 data-t="sk_h">Skills</h2>
+  <p class="lead" data-t="sk_lead">The tools I use to build, deploy and measure AI systems.</p>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.rec .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.rec .box{border:1px solid var(--line);border-radius:16px;padding:26px;background:linear-gradient(135deg,rgba(90,169,255,.14),rgba(90,169,255,.03))}
+.rec h3{font-size:20px;margin-bottom:8px}
+.rec p{margin:0;color:#c9d4e3}
+@media(max-width:760px){.rec .wrap{grid-template-columns:1fr}}
+</style>
+<section class="rec band"><div class="wrap">
+  <div class="box"><h3 data-t="rec1_h">2nd place, national AI Governance Cup</h3><p data-t="rec1_p">The AI Business Assistant took 2nd place in the "AI Economy" nomination of the national award for AI in public administration, organised by the Ministry of Artificial Intelligence and Digital Development.</p></div>
+  <div class="box"><h3 data-t="rec2_h">GITEX AI Central Asia &amp; Caucasus 2026</h3><p data-t="rec2_p">Presented the AI Business Assistant at the region's first GITEX in Almaty and gave an interview about AI in government services.</p></div>
+</div></section>
+
+<style>
+.contact{background:linear-gradient(180deg,var(--bg2),#0a1020);text-align:center}
+.contact p{color:#c9d4e3;margin:0 auto 26px;max-width:56ch}
+.contact .btns{justify-content:center}
+.contact .mail{display:block;margin-top:20px;color:var(--mute);font-size:15px}
+footer{padding:22px 16px;text-align:center;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+</style>
+<section class="contact band" id="contact"><div class="wrap">
+  <h2 data-t="ct_h">Let's work together</h2>
+  <p data-t="ct_p">I'm open to Data Scientist, ML Engineer and AI Engineer roles, remote or with business travel. The fastest way to reach me is by email or LinkedIn.</p>
+  <div class="btns">
+    <a class="btn pri" href="mailto:oralalikhan@gmail.com" data-t="ct_mail">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/alikhan-oral-5923481b9/">LinkedIn</a>
+    <a class="btn" href="https://github.com/MoalikhanM">GitHub</a>
+  </div>
+  <span class="mail">oralalikhan@gmail.com</span>
+</div></section>
+<footer data-t="footer">© 2026 Alikhan Oral · Data Scientist / AI Engineer · Astana, Kazakhstan</footer>
+
+<script>
+{
+const GH = "https://github.com/MoalikhanM/";
+const T = {
+en: {
+  name:"Alikhan Oral", nav_about:"About", nav_projects:"Projects", nav_exp:"Experience", nav_skills:"Skills", nav_contact:"Contact",
+  hero_p:"I build machine learning and LLM systems that run in production — scoring, forecasting, NLP and AI agents for national-scale government services in Kazakhstan.",
+  btn_projects:"See projects", btn_cv:"Download CV", core:"in production",
+  about_h:"About me",
+  about_1:"I'm a Data Scientist and AI Engineer who takes models from the first prototype to systems people use every day. For almost three years at E-Finance Center, the state IT integrator of Kazakhstan, I built AI solutions for the Ministry of Finance, the State Revenue Committee, the Ministry of National Economy and the Ministry of Industry and Construction.",
+  about_2:"My work covers the full cycle: collecting and integrating data, training scoring, forecasting and NLP models, building LLM agents, serving models on GPU clusters, and integrating them into existing platforms. I also present results and model logic to senior decision-makers, including ministers and members of Parliament.",
+  about_3:"Before that, I worked on computer vision — real-time object detection and medical image classification — during my studies in South Korea and an internship in Astana.",
+  proj_h:"Selected projects", proj_lead:"Government projects, so the source code is private. Each GitHub repository shows the problem, the solution, the results and screenshots.",
+  more:"View on GitHub →",
+  exp_h:"Experience", exp_lead:"From computer vision research to production AI for national-scale systems.",
+  sk_h:"Skills", sk_lead:"The tools I use to build, deploy and measure AI systems.",
+  rec1_h:"2nd place, national AI Governance Cup",
+  rec1_p:"The AI Business Assistant took 2nd place in the \"AI Economy\" nomination of the national award for AI in public administration, organised by the Ministry of Artificial Intelligence and Digital Development.",
+  rec2_h:"GITEX AI Central Asia & Caucasus 2026",
+  rec2_p:"Presented the AI Business Assistant at the region's first GITEX in Almaty and gave an interview about AI in government services.",
+  ct_h:"Let's work together", ct_p:"I'm open to Data Scientist, ML Engineer and AI Engineer roles, remote or with business travel. The fastest way to reach me is by email or LinkedIn.",
+  ct_mail:"Email me", footer:"© 2026 Alikhan Oral · Data Scientist / AI Engineer · Astana, Kazakhstan",
+  stats:[["3+ years","building AI and ML in production"],["20,000+","users of the AI Business Assistant in six months"],["10,000+","government functions analysed with LLMs"],["2nd place","\"AI Economy\", national AI Governance Cup"]],
+  facts:[["Based in","Astana, Kazakhstan (UTC+5)"],["Work format","Remote, open to business travel"],["Availability","Available now"],["Education","B.Sc. Computer Science and Engineering, Pusan National University"],["Languages","Kazakh, Russian (native) · English (professional) · Korean"]],
+  chips:["Scoring","risk and reliability models","Forecasting","time series and trends","NLP","text understanding","LLM agents","assistants and automation","Computer vision","detection and classification","Data pipelines","collection and integration"],
+  projects:[
+    {t:"AI Business Assistant", d:"An LLM agent on a government portal that analyses geolocation, demographic and economic data and recommends where to open a business — with a score and a clear explanation.", r:"20,000+ users in six months · 2nd place, AI Governance Cup", s:["LLM agent","Geo-analytics","FastAPI","PostgreSQL","vLLM"]},
+    {t:"AI Government Function Analyzer", d:"An AI platform that assesses government bodies in all aspects: whether they perform their required functions, where functions are duplicated or redundant, and whether the budget is justified.", r:"10,000+ functions ranked with LLM-written justifications", s:["LLM","NLP","Semantic similarity","Embeddings","FastAPI"]},
+    {t:"Budget Forecasting Platform", d:"Forecasts national and local budget revenues and expenditures with time-series and ML models, following the official methodology, with fact-vs-forecast accuracy checks.", r:"Replaced manual Excel forecasting at a government ministry", s:["SARIMAX","Prophet","CatBoost","LightGBM","PostgreSQL"]},
+    {t:"AI Call Center Assistant", d:"AI agents on a web platform and in Telegram that answer common questions instantly, with answer ratings, quality control and statistics for call-center operators.", r:"Operators focus on complex requests; every answer is rated", s:["AI agents","Knowledge base","Telegram bots","FastAPI","PostgreSQL"]}
+  ],
+  other:[
+    ["Manufacturer scoring platform","LightGBM scoring model and ReactJS platform for the Domestic Goods Manufacturer Register, now used by all domestic manufacturers."],
+    ["National Product Catalog","Model that classifies products and extracts their characteristics from names and descriptions, used by businesses nationwide."],
+    ["Medical image classification","COVID-19 and pneumonia classifier from chest X-ray and CT scans (U-Net, ResNet-50, DenseNet-169) — my thesis project."]
+  ],
+  jobs:[
+    {w:"Jan 2024 – Nov 2026", p:"Astana, Kazakhstan", t:"Data Scientist / AI Engineer", o:"E-Finance Center — state IT integrator for national-scale government systems",
+     b:["Built and deployed ML, NLP and LLM solutions for four government bodies","Delivered scoring, forecasting and classification models used nationwide","Built LLM agents, served models on GPU clusters with vLLM and integrated them into existing platforms","Presented solutions to ministers, members of Parliament and the Government"]},
+    {w:"Nov 2023 – Dec 2023", p:"Astana, Kazakhstan", t:"Computer Vision Intern", o:"KazDream Technologies — Beyne AI",
+     b:["Developed a YOLOv5-based model for real-time detection of missing objects in live camera video from crowded public places"]},
+    {w:"Jun 2021 – Jan 2023", p:"Busan, South Korea", t:"Office Assistant → Research Assistant", o:"Pusan National University — Department of Computer Science and Engineering",
+     b:["Part of the team that built a Django platform the department adopted as its grading system","Built a COVID-19 and pneumonia classifier from chest X-ray and CT scans","Guided international students through the education process"]}
+  ],
+  skills:[["Machine learning","CatBoost, LightGBM, scoring models, feature engineering, scikit-learn"],["Forecasting","SARIMA, SARIMAX, Prophet, NeuralProphet, hybrid models"],["LLMs & NLP","LLM agents, RAG, vLLM, LoRA fine-tuning, prompt and context design, embeddings"],["Models used","AlemGPT, Gemma 3 27B, Gemma 4 31B, KazLLM 70B, Qwen3"],["Deep learning & CV","PyTorch, TensorFlow, YOLOv5, U-Net, ResNet-50, DenseNet-169"],["Engineering & data","Python, SQL, PostgreSQL, FastAPI, Docker, GPU clusters, React"]]
+},
+ru: {
+  name:"Алихан Орал", nav_about:"Обо мне", nav_projects:"Проекты", nav_exp:"Опыт", nav_skills:"Навыки", nav_contact:"Контакты",
+  hero_p:"Создаю системы машинного обучения и LLM, которые работают в продакшене: скоринг, прогнозирование, NLP и ИИ-агенты для государственных сервисов национального масштаба в Казахстане.",
+  btn_projects:"Смотреть проекты", btn_cv:"Скачать резюме", core:"в продакшене",
+  about_h:"Обо мне",
+  about_1:"Я Data Scientist и AI Engineer: довожу модели от первого прототипа до систем, которыми люди пользуются каждый день. Почти три года в Центре электронных финансов, государственном IT-интеграторе Казахстана, я создавал ИИ-решения для Министерства финансов, Комитета государственных доходов, Министерства национальной экономики и Министерства промышленности и строительства.",
+  about_2:"Моя работа охватывает весь цикл: сбор и интеграцию данных, обучение моделей скоринга, прогнозирования и NLP, создание LLM-агентов, развёртывание моделей на GPU-кластерах и их интеграцию в действующие платформы. Также презентую результаты и логику моделей руководству высшего уровня, включая министров и депутатов Парламента.",
+  about_3:"До этого занимался компьютерным зрением — детекцией объектов в реальном времени и классификацией медицинских изображений — во время учёбы в Южной Корее и стажировки в Астане.",
+  proj_h:"Избранные проекты", proj_lead:"Это государственные проекты, поэтому исходный код закрыт. В каждом GitHub-репозитории описаны задача, решение, результаты и скриншоты.",
+  more:"Смотреть на GitHub →",
+  exp_h:"Опыт работы", exp_lead:"От исследований в компьютерном зрении до промышленного ИИ для систем национального масштаба.",
+  sk_h:"Навыки", sk_lead:"Инструменты, с помощью которых я создаю, развёртываю и оцениваю ИИ-системы.",
+  rec1_h:"2-е место, национальная премия AI Governance Cup",
+  rec1_p:"AI-бизнес-ассистент занял 2-е место в номинации «AI Экономика» национальной премии за внедрение ИИ в государственном управлении, организованной Министерством искусственного интеллекта и цифрового развития.",
+  rec2_h:"GITEX AI Central Asia & Caucasus 2026",
+  rec2_p:"Представил AI-бизнес-ассистента на первом в регионе GITEX в Алматы и дал интервью об ИИ в государственных сервисах.",
+  ct_h:"Давайте работать вместе", ct_p:"Рассматриваю позиции Data Scientist, ML Engineer и AI Engineer — удалённо или с командировками. Быстрее всего со мной можно связаться по почте или в LinkedIn.",
+  ct_mail:"Написать на почту", footer:"© 2026 Алихан Орал · Data Scientist / AI Engineer · Астана, Казахстан",
+  stats:[["3+ года","разработки ИИ и ML для продакшена"],["20 000+","пользователей AI-бизнес-ассистента за полгода"],["10 000+","государственных функций проанализировано с помощью LLM"],["2-е место","«AI Экономика», национальная премия AI Governance Cup"]],
+  facts:[["Город","Астана, Казахстан (UTC+5)"],["Формат работы","Удалённо, готов к командировкам"],["Доступность","Могу выйти сразу"],["Образование","Бакалавр, компьютерные науки и инженерия, Пусанский национальный университет"],["Языки","Казахский, русский (родные) · английский (профессиональный) · корейский"]],
+  chips:["Скоринг","модели риска и надёжности","Прогнозирование","временные ряды и тренды","NLP","понимание текста","LLM-агенты","ассистенты и автоматизация","Компьютерное зрение","детекция и классификация","Пайплайны данных","сбор и интеграция"],
+  projects:[
+    {t:"AI-бизнес-ассистент", d:"LLM-агент на государственном портале, который анализирует геоданные, демографию и экономические показатели и рекомендует, где открыть бизнес, — с оценкой и понятным объяснением.", r:"20 000+ пользователей за полгода · 2-е место, AI Governance Cup", s:["LLM-агент","Гео-аналитика","FastAPI","PostgreSQL","vLLM"]},
+    {t:"AI-анализатор государственных функций", d:"ИИ-платформа комплексной оценки государственных органов: выполняют ли они возложенные функции, где функции дублируются или избыточны и обоснован ли бюджет.", r:"10 000+ функций проранжировано с обоснованиями от LLM", s:["LLM","NLP","Семантическое сходство","Эмбеддинги","FastAPI"]},
+    {t:"Платформа прогнозирования бюджета", d:"Прогнозирует доходы и расходы республиканского и местных бюджетов с помощью моделей временных рядов и ML по официальной методике, со сравнением прогноза и факта.", r:"Заменила ручное прогнозирование в Excel в министерстве", s:["SARIMAX","Prophet","CatBoost","LightGBM","PostgreSQL"]},
+    {t:"AI-ассистент для call-центра", d:"ИИ-агенты на веб-платформе и в Telegram, которые мгновенно отвечают на типовые вопросы, с оценкой ответов, контролем качества и статистикой для операторов.", r:"Операторы занимаются сложными обращениями; каждый ответ оценивается", s:["ИИ-агенты","База знаний","Telegram-боты","FastAPI","PostgreSQL"]}
+  ],
+  other:[
+    ["Платформа скоринга производителей","Скоринговая модель на LightGBM и платформа на ReactJS для Реестра отечественных товаропроизводителей; ею пользуются все отечественные производители."],
+    ["Национальный каталог товаров","Модель, которая классифицирует товары и извлекает их характеристики из названия и описания; используется бизнесом по всей стране."],
+    ["Классификация медицинских изображений","Классификатор COVID-19 и пневмонии по рентгеновским снимкам и КТ (U-Net, ResNet-50, DenseNet-169) — моя дипломная работа."]
+  ],
+  jobs:[
+    {w:"янв. 2024 – нояб. 2026", p:"Астана, Казахстан", t:"Data Scientist / AI Engineer", o:"Центр электронных финансов — государственный IT-интегратор информационных систем национального масштаба",
+     b:["Разрабатывал и внедрял ML-, NLP- и LLM-решения для четырёх государственных органов","Создал модели скоринга, прогнозирования и классификации, которые используются по всей стране","Разрабатывал LLM-агентов, развёртывал модели на GPU-кластерах через vLLM и интегрировал их в действующие платформы","Презентовал решения министрам, депутатам Парламента и Правительству"]},
+    {w:"нояб. 2023 – дек. 2023", p:"Астана, Казахстан", t:"Стажёр по компьютерному зрению", o:"KazDream Technologies — Beyne AI",
+     b:["Разработал модель на основе YOLOv5 для обнаружения оставленных предметов в видеопотоке с камер в местах массового скопления людей"]},
+    {w:"июнь 2021 – янв. 2023", p:"Пусан, Южная Корея", t:"Офис-ассистент → ассистент-исследователь", o:"Пусанский национальный университет — кафедра компьютерных наук и инженерии",
+     b:["В составе команды разработал платформу на Django, которую кафедра внедрила как систему оценивания","Разработал классификатор COVID-19 и пневмонии по рентгеновским снимкам и КТ","Консультировал иностранных студентов по вопросам учебного процесса"]}
+  ],
+  skills:[["Машинное обучение","CatBoost, LightGBM, скоринговые модели, feature engineering, scikit-learn"],["Прогнозирование","SARIMA, SARIMAX, Prophet, NeuralProphet, гибридные модели"],["LLM и NLP","LLM-агенты, RAG, vLLM, дообучение LoRA, проектирование промптов и контекста, эмбеддинги"],["Используемые модели","AlemGPT, Gemma 3 27B, Gemma 4 31B, KazLLM 70B, Qwen3"],["Глубокое обучение и CV","PyTorch, TensorFlow, YOLOv5, U-Net, ResNet-50, DenseNet-169"],["Разработка и данные","Python, SQL, PostgreSQL, FastAPI, Docker, GPU-кластеры, React"]]
+}};
+const IMG = ["img/p_assistant.jpg","img/p_analyzer.jpg","img/p_forecast.jpg","img/p_callcenter.jpg"];
+const REPO = ["ai-business-location-assistant","ai-government-function-analyzer","budget-forecasting-platform","ai-call-center-assistant"];
+const POS = [[280,52],[470,140],[470,330],[280,418],[90,330],[90,140]];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+
+$("links").innerHTML = POS.map(([x, y]) => `<line x1="280" y1="235" x2="${x}" y2="${y}"/><circle cx="${(280 + x) / 2}" cy="${(235 + y) / 2}" r="3" fill="#8fd0ff" stroke="none"/>`).join("");
+
+const render = lang => {
+  const L = T[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-t]").forEach(el => { const v = L[el.dataset.t]; if (v != null) el.textContent = v; });
+  $("core2").textContent = L.core;
+  $("chips").innerHTML = POS.map(([x, y], i) => `
+    <g transform="translate(${x - 92} ${y - 28})">
+      <rect width="184" height="56" rx="12" fill="url(#chip)" stroke="#5aa9ff" stroke-opacity=".55"/>
+      <text x="92" y="25" text-anchor="middle" fill="#eef3fb" font-size="14.5" font-weight="700">${esc(L.chips[i * 2])}</text>
+      <text x="92" y="43" text-anchor="middle" fill="#9fb0c7" font-size="11.5">${esc(L.chips[i * 2 + 1])}</text>
+    </g>`).join("");
+  $("stats").innerHTML = L.stats.map(([b, s]) => `<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  $("facts").innerHTML = L.facts.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("");
+  $("cards").innerHTML = L.projects.map((p, i) => `
+    <article class="card">
+      <div class="img"><img src="${IMG[i]}" alt="${esc(p.t)}" loading="lazy"></div>
+      <div class="body">
+        <h3>${esc(p.t)}</h3>
+        <p>${esc(p.d)}</p>
+        <div class="res">${esc(p.r)}</div>
+        <div class="tags">${p.s.map(x => `<span>${esc(x)}</span>`).join("")}</div>
+        <a class="more" href="${GH + REPO[i]}">${esc(L.more)}</a>
+      </div>
+    </article>`).join("");
+  $("other").innerHTML = L.other.map(([h, d]) => `<div class="mini"><h4>${esc(h)}</h4><p>${esc(d)}</p></div>`).join("");
+  $("jobs").innerHTML = L.jobs.map(j => `
+    <div class="job">
+      <div class="when"><b>${esc(j.w)}</b>${esc(j.p)}</div>
+      <div><h3>${esc(j.t)}</h3><div class="org">${esc(j.o)}</div><ul>${j.b.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>
+    </div>`).join("");
+  $("sk").innerHTML = L.skills.map(([h, t]) => `<div><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join("");
+  $("l-en").setAttribute("aria-pressed", lang === "en");
+  $("l-ru").setAttribute("aria-pressed", lang === "ru");
+  try { localStorage.setItem("lang", lang); } catch (e) {}
+};
+
+let start = "en";
+try { start = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().startsWith("ru") ? "ru" : "en"); } catch (e) {}
+if (!T[start]) start = "en";
+render(start);
+$("l-en").addEventListener("click", () => render("en"));
+$("l-ru").addEventListener("click", () => render("ru"));
+
+const svg = $("net");
+const draw = () => {
+  const W = svg.clientWidth, H = svg.clientHeight;
+  if (!W || !H) return;
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const pts = [];
+  for (let i = 0; i < 80; i++) pts.push([W * 0.45 + r() * W * 0.55, r() * H]);
+  let out = "";
+  for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+    const d = Math.hypot(pts[i][0] - pts[j][0], pts[i][1] - pts[j][1]);
+    if (d < 150) out += `<line x1="${pts[i][0]}" y1="${pts[i][1]}" x2="${pts[j][0]}" y2="${pts[j][1]}" stroke="#4ea3ff" stroke-opacity="${(0.25 * (1 - d / 150)).toFixed(3)}"/>`;
+  }
+  for (const [x, y] of pts) out += `<circle cx="${x}" cy="${y}" r="${(1.5 + r() * 2).toFixed(1)}" fill="#7cc4ff" fill-opacity="${(0.3 + r() * 0.4).toFixed(2)}"/>`;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svg.innerHTML = out;
+};
+const ro = new ResizeObserver(draw); ro.observe(svg);
+
+fetch("Alikhan_Oral_CV.pdf", {method: "HEAD"}).then(r => { if (r.ok) $("cv").hidden = false; }).catch(() => {});
+}
+</script>
+</body>
+</html>
